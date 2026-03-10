@@ -53,7 +53,7 @@
  * ══════════════════════════════════════════════
  */
 
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback } from "react";
 import { createClient } from "@supabase/supabase-js";
 
 // ── Supabase 設定（從 .env.local 讀取）─────────
@@ -468,7 +468,6 @@ function PortfolioTab({ userId }) {
   const [saving, setSaving] = useState(false);
   const [aiLoading, setAiLoading] = useState(false);
   const [aiResult, setAiResult] = useState("");
-  const fileRef = useRef();
 
   useEffect(() => {
     load();
