@@ -601,8 +601,10 @@ function PortfolioTab({ userId }) {
       {/* Actions */}
       <div style={{ display: "flex", gap: 8, marginBottom: 16 }}>
         <button onClick={openAdd} style={{ flex: 1, padding: "10px 14px", borderRadius: 10, border: "1px solid rgba(59,130,246,.4)", background: "rgba(59,130,246,.12)", color: "#60a5fa", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>＋ 新增持股</button>
-        <button onClick={() => fileRef.current.click()} style={{ padding: "10px 14px", borderRadius: 10, border: "1px solid rgba(255,255,255,.12)", background: "rgba(255,255,255,.04)", color: "#9ca3af", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>📂 匯入 CSV</button>
-        <input ref={fileRef} type="file" accept=".csv" onChange={handleCSV} style={{ display: "none" }} />
+        <label style={{ padding: "10px 14px", borderRadius: 10, border: "1px solid rgba(255,255,255,.12)", background: "rgba(255,255,255,.04)", color: "#9ca3af", fontWeight: 700, fontSize: 14, cursor: "pointer" }}>
+          📂 匯入 CSV
+          <input type="file" accept=".csv" onChange={handleCSV} style={{ display: "none" }} />
+        </label>
       </div>
 
       {/* CSV import hint */}
